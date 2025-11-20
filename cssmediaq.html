@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+     <head>
+     <meta charset="utf-8">
+     <meta http-equiv="=X-UA-compatible" content="IE=edge">
+     <title>css media </title>
+     <meta name="description" content="" />
+     <meta name="viewport" content="width=device-width, intial-scale-1" /> 
+     <link rel="stylesheet" href="">
+     <style>
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            font-family: 'Courier New', Courier, monospace;
+            background-color: aliceblue;
+            padding: 20px;
+        }
+        h2{
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+
+        p{
+            font-size: 1rem;
+            color: #666;
+        }
+
+        .post-container{
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+            max-width: 100%;
+            background-color: #666;
+            margin: 0 auto;
+        }
+
+        /*mobile devices*/
+        @media (max-width: 480px){
+            h2{
+                font-size: 1.1rem;
+            }
+            p{
+                font-size: 0.9rem;
+            }
+            .post-container{
+                grid-template-columns: 1fr;
+            }
+
+        }
+        /*tablet devices*/
+
+        @media (min-width: 768px){
+            h2{
+                font-size: 1.3rem;
+            }
+            p{
+                font-size: 1rem;
+            }
+            .post-container{
+                grid-template-columns: 1fr 1fr;
+            }
+
+        }
+        /*desktop devices*/
+
+        @media (min-width: 1024px){
+            h2{
+                font-size: 1.3rem;
+            }
+            p{
+                font-size: 1rem;
+            }
+            .post-container{
+                grid-template-columns: 1fr 1fr 1fr 1fr;
+            }
+
+        }
+
+     </style>
+     </head>
+     <body>
+        <section class="post-container">
+            <div class="post-card">
+                <img src="C:\Users\Sahal Abdi\Pictures\ice2.webp" height="200px" width="200px">
+                <h2>post title</h2>
+                <p>this is the description for the post</p>
+            </div>
+            <div class="post-card">
+                <img src="C:\Users\Sahal Abdi\Pictures\ice2.webp" height="200px" width="200px">
+                <h2>post title</h2>
+                <p>this is the description for the post</p>
+            </div>
+            <div class="post-card">
+                <img src="C:\Users\Sahal Abdi\Pictures\ice2.webp" height="200px" width="200px">
+                <h2>post title</h2>
+                <p>this is the description for the post</p>
+            </div>
+            <div class="post-card">
+                <img src="C:\Users\Sahal Abdi\Pictures\ice2.webp" height="200px" width="200px">
+                <h2>post title</h2>
+                <p>this is the description for the post</p>
+            </div>
+            <div class="post-card">
+                <img src="C:\Users\Sahal Abdi\Pictures\ice2.webp" height="200px" width="200px">
+                <h2>post title</h2>
+                <p>this is the description for the post</p>
+            </div>
+            <div class="post-card">
+                <img src="C:\Users\Sahal Abdi\Pictures\ice2.webp" height="200px" width="200px">
+                <h2>post title</h2>
+                <p>this is the description for the post</p>
+            </div>
+            
+        </section>
+     </body>
+</html>

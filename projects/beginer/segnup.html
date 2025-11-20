@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="=X-UA-compatible" content="IE=edge">
+    <title>login form</title>
+    <meta name="description" content="" />
+    <meta name="viewport" content="width=device-width, intial-scale-1" />
+    <link rel="stylesheet" href="">
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+            background-color: #00031a;
+        }
+        .login-container{
+            position: absolute;
+            z-index: 1;
+            background-color: #1e1e2d;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+            width: 350px;
+            text-align: center;
+            border-radius: 8px;
+        }
+        .login-container h2{
+            color: #fff;
+            margin-bottom: 20px;
+        }
+        .input-group{
+            margin-bottom: 15px;
+            text-align: left;
+            padding: 10px;
+        }
+        .input-group label{
+            display: block;
+            color: #aaa;
+            margin-bottom: 5px;
+            font-size: 14px;
+        }
+        .input-group input{
+            width: 100%;
+            padding: 20px;
+            font-size: 16px;
+            border-radius: 6px;
+            background-color: #29293d;
+            color: white;
+            outline: none;
+        }
+        .login-btn{
+            width: 100%;
+            padding: 10px;
+            font-size: 16px;
+            color: white;
+            background-color: #0066ff;
+            border: none;
+            border-radius: 6px;
+            margin: 15px 0;
+        }
+        .social-buttons{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 10px;
+        }
+        .social-buttons button{
+            width: 48%;
+            padding: 10px;
+            color: white;
+             border: none;
+             border-radius: 6px;
+        }
+        .social-buttons .facebook-btn{
+            background-color: #dfbc10;
+        }
+        .social-buttons .google-btn{
+            background-color: #d61243;
+        }
+        .background-circles{
+            position: absolute;
+            top: -100px;
+            left: -100px;
+            width: 300px;
+            height: 300px;
+            background-color: #0066ff;
+            border-radius: 50%;
+            filter: blur(150px);
+            z-index: 0;
+        }
+        .background-circles:nth-child(2){
+            top: auto;
+            bottom: -100px;
+            right: -100px;
+            left: auto;
+            background-color: #d61243;
+        }
+    </style>
+</head>
+<body>
+    <div class="background-circles"></div>
+    <div class="background-circles"></div>
+    <div class="login-container">
+        <h2>login here</h2>
+        <div class="input-group">
+            <label for="username">username</label>
+            <input type="text" id="username" placeholder="username">
+        </div>
+        <div class="input-group">
+            <label for="password">password</label>
+            <input type="text" id="username" placeholder="password">
+        </div>
+        <button type="submit" class="login-btn">login</button>
+        <div class="social-buttons">
+        <button class="google-btn">google</button>
+        <button class="facebook-btn">facebook</button>
+        </div>
+    </div>
+</body>
+</html>

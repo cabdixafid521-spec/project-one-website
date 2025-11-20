@@ -1,0 +1,10 @@
+.boxmodal{
+    background-color: cornflowerblue;
+    font-size: 1.5rem;
+    width: 300px;
+    height:auto;
+    border: 2px solid red;
+    padding: 20px;
+    margin: 50px;
+    box-sizing: border-box;
+}

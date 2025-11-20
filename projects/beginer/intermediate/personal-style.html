@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="=X-UA-compatible" content="IE=edge">
+    <title> personal style</title>
+    <meta name="description" content="" />
+    <meta name="viewport" content="width=device-width, intial-scale-1" />
+    <link rel="stylesheet" href="">
+    <style>
+        body{
+            font-family: sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: aliceblue;
+            color: #333;
+        }
+        /* hero*/
+        .hero{
+            background: url("https://fiverr-res.cloudinary.com/image/upload/f_auto,q_auto/v1/attachments/generic_asset/asset/f450d4e63211ef94ed6fd29409ac1a7d-1650457056397/pink%20color-min.jpg");
+            height: 70vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+        }
+        .hero h1{
+            font-size: 3rem;
+        }
+        .hero p{
+            font-size: 1.2rem;
+        }
+        /*navbar*/
+        .navbar{
+            background-color: #333;
+            padding: 10px 0;
+        }
+        .navbar ul{
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            padding: 0;
+        }
+        .navbar ul li{
+            margin: 0 20px;
+        }
+        .navbar ul li a{
+            color: white;
+            text-decoration: none;
+            font-size: 1rem;
+        }
+        .navbar ul li a:hover{
+            text-decoration: underline;
+        }
+        .main-content{
+            max-width: 80%;
+            margin: 0 auto;
+        }
+        .gallery{
+            padding: 10px 20px;
+            margin-bottom: 20px;
+        }
+        .gallery h2{
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .gallery .gallery-grid{
+            display: grid;
+            grid-template-columns: repeat(auto-fit,minmax(150px,1fr));
+            gap: 15px;
+            justify-content: center;
+        }
+        .gallery .gallery-grid .gallery-item{
+            position: relative;
+            overflow: hidden;
+            border-radius: 8px;
+            transition: transform 0.3s ease-in;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .gallery .gallery-grid .gallery-item:hover{
+            transform: scale(1.1);
+        }
+        .gallery .gallery-grid .gallery-item img{
+            width: 100%;
+        }
+        .gallery .gallery-grid .gallery-item .overlay{
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.1);
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: opacity 03s;
+            opacity: 0;
+        }
+        .gallery .gallery-grid .gallery-item:hover .overlay{
+            opacity: 1;
+        }
+        #blog{
+            padding: 5px 20px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        #blog h2{
+            font-size: 2.5rem;
+        }
+        .blog-container{
+            display: grid;
+            grid-template-columns: repeat(auto-fit,minmax(150px,1fr));
+            gap: 15px;
+            justify-content: center;
+        }
+        .blog-container article{
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .blog-container article img{
+            width: 100%;
+            height: 60%;
+            object-fit: cover;
+        }
+        footer{
+            margin: 20px 0;
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+        
+    </style>
+</head>
+<body>
+    <!--header-->
+    <header class="hero">
+        <div class="content">
+            <h1>welcome to my style</h1>
+            <p>Et est irure aliqua aliquip commodo. Exercitation nisi ex amet labore laborum sunt 
+                proident anim ut aliqua. Nostrud non incididunt elit ea commodo excepteur et elit esse.
+                 Consectetur anim veniam sit sint.</p>
+        </div>
+    </header>
+     <!--navbar-->
+    <nav class="navbar">
+        <ul>
+            <li><a href="#mygallery">Gallery</a></li>
+            <li><a href="#journey">Journery</a></li>
+            <li><a href="#blog">Blog</a></li>
+        </ul>
+    </nav>
+    <!--main content-->
+    <main class="main-content">
+        <!--gallery section-->
+        <section class="gallery" id="mygallery">
+            <h2>Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5SqVoBgekvMaWgAGaK-KG0lyLu_lV75iH8A&s" >
+                    <div class="overlay">my new style</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyQP_-zUkdE1ysRquKB3IVhMTRiy1Um1ORyw&s" >
+                    <div class="overlay">In mogadishu</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_SVlLxTYLt--UOAkwUwgM7nxP37GvdRDfgg&s" >
+                    <div class="overlay">In hargeisa</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.squarespace-cdn.com/content/v1/58add8dd6a49639a87822092/1654105465923-95DJO7H19YLTGOSB4CLO/how-to-style-mens-jeans.jpg?format=750w" >
+                    <div class="overlay">In mogadishu</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://i.pinimg.com/564x/d4/75/85/d475854674f4ea057e521ed980a31bb4.jpg" >
+                    <div class="overlay">In hargeisa</div>
+                </div>
+            </div>
+        </section>
+        <!--journery-->
+        <section class="gallery" id="journey">
+            <h2>Journery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://www.theladders.com/wp-content/uploads/journey-road-190730-1000x563.jpg" >
+                    <div class="overlay">my new style</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://thumbs.dreamstime.com/b/long-journey-success-female-college-student-walk-road-to-start-her-gain-bright-future-43783928.jpg" >
+                    <div class="overlay">In mogadishu</div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://static.vecteezy.com/system/resources/thumbnails/001/920/151/small/silhouette-of-a-young-backpacker-man-walking-during-sunset-free-photo.jpg" >
+                    <div class="overlay">In hargeisa</div>
+                </div>
+                <div class="gallery-item">
+                <img src="https://st2.depositphotos.com/1943809/5845/i/450/depositphotos_58457669-stock-photo-concept-of-man-follows-the.jpg">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://st2.depositphotos.com/1943809/5845/i/450/depositphotos_58457669-stock-photo-concept-of-man-follows-the.jpg" >
+                    <div class="overlay">In hargeisa</div>
+                </div>
+            </div>
+        </section>
+        <!--blog-->
+        <section id="blog" class="Blog-section">
+            <h2>Blog</h2>
+            <div class="blog-container">
+                <article>
+                    <img src="https://img.freepik.com/free-photo/teamwork-making-online-blog_53876-94868.jpg?semt=ais_hybrid&w=740&q=80" >
+                    <h2>style tips</h2>
+                </article>
+                <article>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRpyG02aeImmkEe1yWgOr-AUu1ntlVFRUQFNVYYUiqZXHbLierYqMZzYxDU41Sr9lxtakM&usqp=CAU" >
+                    <h2>style tips</h2>
+                </article>
+                <article>
+                    <img src="https://www.lisedunetwork.com/wp-content/uploads/2019/06/Blog-1.jpg">
+                    <h2>style tips</h2>
+                </article>
+            </div>
+        </section>
+        <footer>
+          <p>&copy; 2024 my personal style</p>
+        </footer>
+    </main>
+</body>
+</html>

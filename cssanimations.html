@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+     <head>
+     <meta charset="utf-8">
+     <meta http-equiv="=X-UA-compatible" content="IE=edge">
+     <title>css animations</title>
+     <meta name="description" content="" />
+     <meta name="viewport" content="width=device-width, intial-scale-1" /> 
+     <link rel="stylesheet" href="">
+
+      <style>
+
+      *{
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body{
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        background-color: #f8f9fa;
+        color: #333;
+        line-height: 1.6;
+        padding: 20px;
+        text-align: center;
+      }
+
+      main{
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+      }
+
+      header{
+        margin-bottom: 30px;
+
+      }
+    
+
+      section{
+        background-color: white;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0,0.1);
+        padding: 20px;
+      }
+
+      .container{
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+      }
+
+      /*transition*/
+      .card{
+        width: 150px;
+        height: 100px;
+        background-color: #f0f0f0;
+        box-shadow: 0 4px 6px rgba(0,0,0,0,0.1);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-weight: bold;
+        transition: background-color 0.3s, box-shadow 0.3s;
+      }
+
+      .btn{
+        padding: 10px 20px;
+        background-color: rgb(230, 121, 121);
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: background-color 0.3s, transform;
+      }
+
+      .card:hover{
+        background-color: aqua;
+        box-shadow: 0 8px 12px rgba(0,0,0,0,0.1);
+      }
+
+      .btn:hover{
+        background-color: #333;
+        transform: rotate(45deg);         /*ratateka wxa waye sawirka marka kudhufato qalocsamaa*/
+      }
+
+      /*transformation*/
+
+      .square{
+        width: 100px;
+        height: 100px;
+        background-color: green;
+        transition: transform 0.3s;
+      }
+
+      .square:hover{ 
+        transform: scale(1.1);
+      }
+
+      /* animation*/
+
+      .ball{
+        width: 50px;
+        height: 50px;
+        background-color: coral;
+        border-radius: 50%;
+        animation: bounce 1s infinite;
+        
+      }
+      @keyframes bounce{
+        0% ,100%{
+            transform: translateY(0);
+        }
+        50%{
+            transform: translateY(-30px);
+        }
+      }
+
+      .fade-text{
+        font-size: 24px;
+        animation: fade 2s infinite;           /*infinite wxa waye wx bob bodayo manta dhan*/
+      }
+
+      @keyframes fade{
+        0% ,100%{
+            opacity: 1;
+        }
+        50%{
+            opacity: 0.3;                       /* opacity wxa waye fqoralko qafiif kadhigaa*/
+        }
+      }
+
+
+      </style>
+     </head>
+     <body>
+        <header>
+            <h1>css effects showcases</h1>
+            <p>explore transitions, transformations and animations</p>
+        </header>
+        <main>
+
+            <!--transitions-->
+            <section>
+                <h2>css transitions</h2>
+                <div class="container">
+                    <div class="card"> hover me</div>
+                    <button class="btn"> hover me</button>
+                </div>
+            </section>
+            <!--transformation-->
+            <section>
+                <h2>css transformations</h2>
+                <div class="container">
+                    <div class="square"></div>
+                    <img src="https:placeholder.com/100" class="image" />
+                </div>
+            </section>
+            <!--animations-->
+            <section>
+                <h2>css animations</h2>
+                <div class="container">
+                    <div class="ball"></div>
+                    <p class="fade-text"> i fade in and out</p>
+                </div>
+            </section>
+
+
+        </main>
+     </body>
+</html>

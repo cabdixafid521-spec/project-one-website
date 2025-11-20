@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="=X-UA-compatible" content="IE=edge">
+    <title> Restaurant</title>
+    <meta name="description" content="" />
+    <meta name="viewport" content="width=device-width, intial-scale-1" />
+    <link rel="stylesheet" href="">
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            background-color: #f9f9f9;
+            line-height: 1.6;
+        }
+        header{
+            background-color: #ffff;
+            padding: 20px 40px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: static;
+            top: 0;
+            z-index: 999;
+        }
+        nav{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        nav ul{
+            display: flex;
+            list-style: none;
+        }
+        nav ul li{
+            margin-right: 30px;
+        }
+        nav ul li:hover{
+            color: aquamarine;
+        }
+        nav .cart button{
+            padding: 8px 16px;
+            background-color: #5cb85c;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        .menu-toggle{
+            display: none;
+        }
+        .hero{
+            background: url("https://t4.ftcdn.net/jpg/02/92/20/37/360_F_292203735_CSsyqyS6A4Z9Czd4Msf7qZEhoxjpzZl1.jpg");
+            background-size: cover;
+            padding: 120px 20px;
+            color: white;
+            text-align: center;
+        }
+        .hero h2{
+            font-size: 42px;
+            font-weight: 700;
+            margin-bottom: 30px;
+            letter-spacing: 2px;
+        }
+        .hero form{
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+        .hero form input{
+            padding: 10px;
+            border-radius: 8px;
+            border: none;
+            width: 300px;
+            font-size: 16px;
+        }
+        form button{
+            padding: 8px 16px;
+            background-color: #5cb85c;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        section{
+            padding: 60px;
+            text-align: center;
+        }
+        h3,h2{
+            text-align: center;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 40px;
+            letter-spacing: 1px;
+        }
+        .menu-item{
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .menu-item .item{
+            background-color: white;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            padding: 20px;
+            border-radius: 12px;
+            width: 250px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        .menu-item .item:hover{
+            transform: translateY(-10);
+        }
+        .menu-item .item img{
+            width: 100%;
+        }
+        .menu-item .item p{
+            font-weight: 500px;
+            margin-top: 10px;
+        }
+        .menu-item .item button{
+            padding: 8px 16px;
+            background-color: #5cb85c;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        .free-section{
+            background-color: #ebe9e9;
+            padding: 60px 40px;
+            text-align: center;
+        }
+        .free-section .food-cards{
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+        .free-section .food-card{
+             background-color: white;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            padding: 20px;
+            border-radius: 12px;
+            width: 250px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        .free-section .food-card:hover{
+            transform: translateY(-10);
+        }
+        .free-section .food-card img{
+            width: 100%;
+            height: 200px;
+            border-top-left-radius: 10px;
+            border-top-right-radius: 10px;
+        }
+        .free-section .food-card p{
+            font-size: 22px;
+            margin-bottom: 20px;
+        }
+        .free-section .food-card button{
+            padding: 8px 16px;
+            background-color: #5cb85c;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+        .contact{
+            background-color: aliceblue;
+            padding: 60px 40px;
+            text-align: center;
+        }
+        .contact form{
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            align-items: center;
+        }
+        .contact form input, .contact textarea{
+            padding: 12px 16px;
+            border-radius: 8px;
+            border: 1px solid#ddd;
+            width: 100%;
+            max-width: 400px;
+            font-size: 16px;
+        }
+        footer{
+            background-color: #333;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        footer ul{
+            list-style: none;
+            margin-top: 20px;
+        }
+        footer ul li{
+            display: inline;
+            margin-right: 20px;
+        }
+        footer ul li a{
+            color: white;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Ceysh</div>
+            <ul class="navbar-links">
+                <li>Home</li>
+                <li>Menu</li>
+                <li>Food</li>
+                <li>Customer</li>
+            </ul>
+            <div class="cart">
+                <button>Sign up</button>
+            </div>
+            <button class="menu-toggle">&#9776</button>
+        </nav>
+    </header>
+    <!--hero section-->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Be the fastest in delivering your food</h2>
+            <form>
+                <input type="text" placeholder="search your dish">
+                <button type="submit">order now</button>
+            </form>
+        </div>
+    </section>
+    <!--our special dishes-->
+    <section class="special-dishes">
+        <h2>our special dishes</h2>
+        <div class="menu-item">
+            <div class="item">
+                <img src="https://www.tastingtable.com/img/gallery/20-delicious-indian-dishes-you-have-to-try-at-least-once/l-intro-1733153567.jpg" >
+                <p>Hamburger streat food</p>
+                <span>$20</span>
+                <button>Add to cart</button>
+            </div>
+            <div class="item">
+                <img src="https://www.tastingtable.com/img/gallery/20-delicious-indian-dishes-you-have-to-try-at-least-once/l-intro-1733153567.jpg" >
+                <p>Hamburger streat food</p>
+                <span>$20</span>
+                <button>Add to cart</button>
+            </div>
+            <div class="item">
+                <img src="https://www.tastingtable.com/img/gallery/20-delicious-indian-dishes-you-have-to-try-at-least-once/l-intro-1733153567.jpg" >
+                <p>Hamburger streat food</p>
+                <span>$20</span>
+                <button>Add to cart</button>
+            </div>
+            <div class="item">
+                <img src="https://www.tastingtable.com/img/gallery/20-delicious-indian-dishes-you-have-to-try-at-least-once/l-intro-1733153567.jpg" >
+                <p>Hamburger streat food</p>
+                <span>$20</span>
+                <button>Add to cart</button>
+            </div>
+            <div class="item">
+                <img src="https://www.tastingtable.com/img/gallery/20-delicious-indian-dishes-you-have-to-try-at-least-once/l-intro-1733153567.jpg" >
+                <p>Hamburger streat food</p>
+                <span>$20</span>
+                <button>Add to cart</button>
+            </div>
+            <div class="item">
+                <img src="https://www.tastingtable.com/img/gallery/20-delicious-indian-dishes-you-have-to-try-at-least-once/l-intro-1733153567.jpg" >
+                <p>Hamburger streat food</p>
+                <span>$20</span>
+                <button>Add to cart</button>
+            </div>
+            <div class="item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBlLokcQ_ntHhK_yj5BbKkBwk9skW21uUgAQ&s" >
+                <p>Hamburger streat food</p>
+                <span>$20</span>
+                <button>Add to cart</button>
+            </div>
+            <div class="item">
+                <img src="https://cdn.prod.website-files.com/64931d2aee18510b47f4bb1f/64d26739f645999c3c34ffb3_6-Must-Have-Indian-Dishes-That-Everyone-Should-Try-Blog-Cover.jpeg" >
+                <p>Hamburger streat food</p>
+                <span>$20</span>
+                <button>Add to cart</button>
+            </div>
+            <div class="item">
+                <img src="https://res.cloudinary.com/rainforest-cruises/images/c_fill,g_auto/f_auto,q_auto/w_1120,h_732,c_fill,g_auto/v1661887113/indian-food/indian-food-1120x732.jpg" >
+                <p>Hamburger streat food</p>
+                <span>$20</span>
+                <button>Add to cart</button>
+            </div>
+            <div class="item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqircnN_3CPEvVbxDm6_ixFZNYmzNXxJwGmA&s" >
+                <p>Hamburger streat food</p>
+                <span>$20</span>
+                <button>Add to cart</button>
+            </div>
+            <div class="item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPltxytMeqLo6RlIlGuEAJZahDIvcwSnYlSA&s" >
+                <p>Hamburger streat food</p>
+                <span>$20</span>
+                <button>Add to cart</button>
+            </div>
+            <div class="item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTcpgZ-FErh1ln4ecPq18BuVlQiaKwZaeOsKw&s" >
+                <p>Hamburger streat food</p>
+                <span>$20</span>
+                <button>Add to cart</button>
+            </div>
+        </div>
+    </section>
+    <!--popular menu-->
+    <section class="popular-menu">
+        <h3>our popular menu</h3>
+         <div class="menu-item">
+            <div class="item">
+                <img src="https://media.newyorker.com/photos/676588afcbb34c47c3142d18/16:9/w_2560,h_1440,c_limit/1-LVD_Froglegs_Horizontal_01.jpg" >
+                <p>Hamburger streat food</p>
+                <span>$20</span>
+                <button>Add to cart</button>
+            </div>
+            <div class="item">
+                <img src="https://www.foodandwine.com/thmb/eAleG5aGQtPlSkaQ15KrwHvjAZk=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/6-Vital-Canadian-Restaurants-FT-4-MAG1223-02cac008b2a443428cec874ac6339c36.jpg" >
+                <p>Hamburger streat food</p>
+                <span>$20</span>
+                <button>Add to cart</button>
+            </div>
+            <div class="item">
+                <img src="https://img.jakpost.net/c/2016/09/29/2016_09_29_12990_1475116504._large.jpg" >
+                <p>Hamburger streat food</p>
+                <span>$20</span>
+                <button>Add to cart</button>
+            </div>
+            <div class="item">
+                <img src="https://img.jakpost.net/c/2016/09/29/2016_09_29_12990_1475116504._large.jpg" >
+                <p>Hamburger streat food</p>
+                <span>$20</span>
+                <button>Add to cart</button>
+            </div>
+            <div class="item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSd-L4QNhHXwGv-QLaRvk2CWvmu942Hj_Hnnw&s" >
+                <p>Hamburger streat food</p>
+                <span>$20</span>
+                <button>Add to cart</button>
+            </div>
+            <div class="item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_vqdQKIKpspikm9on1qwLzdp-EkAhIwaiZg&s" >
+                <p>Hamburger streat food</p>
+                <span>$20</span>
+                <button>Add to cart</button>
+            </div>
+            <div class="item">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSvC1pGhW7_BRwnGuBguLE99tfA0faYflekCA&s" >
+                <p>Hamburger streat food</p>
+                <span>$20</span>
+                <button>Add to cart</button>
+            </div>
+        </div>
+    </section>
+    <!--free section-->
+    <section class="free-section">
+        <h2>free food</h2>
+        <div class="food-cards">
+            <div class="food-card">
+                <img src="https://pentagonfoodgroup.co.uk/blog/wp-content/uploads/2022/07/fast-food.jpg" >
+                <h3>free food</h3>
+                <p>Nostrud eiusmod eiusmod adipisicing aliqua adipisicing magna. Sit cupidatat dolor
+                     labore elit laboris laboris Lorem officia </p>
+                     <button>Enroll</button>
+            </div>
+            <div class="food-card">
+                <img src="https://st.depositphotos.com/1005682/2476/i/450/depositphotos_24762569-stock-photo-fast-food-hamburger-hot-dog.jpg" >
+                <h3>free food</h3>
+                <p>Nostrud eiusmod eiusmod adipisicing aliqua adipisicing magna. Sit cupidatat dolor
+                     labore elit laboris laboris Lorem officia </p>
+                     <button>Enroll</button>
+            </div>
+            <div class="food-card">
+                <img src="https://article.images.consumerreports.org/f_auto/prod/content/dam/CRO-Images-2020/Magazine/05May/CR-Health-Inlinehero-HealthyFastFood-3-20-v2" >
+                <h3>free food</h3>
+                <p>Nostrud eiusmod eiusmod adipisicing aliqua adipisicing magna. Sit cupidatat dolor
+                     labore elit laboris laboris Lorem officia </p>
+                     <button>Enroll</button>
+            </div>
+            <div class="food-card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXwVFSlGjH4maTflsfGyC-wxZ_EwNzWDQi_X4p7-zjUwWP7sjbkMqOi9vZy6RXf89hbHg&usqp=CAU" >
+                <h3>free food</h3>
+                <p>Nostrud eiusmod eiusmod adipisicing aliqua adipisicing magna. Sit cupidatat dolor
+                     labore elit laboris laboris Lorem officia </p>
+                     <button>Enroll</button>
+            </div>
+        </div>
+    </section>
+    <!--contact section-->
+    <section class="contact">
+        <h3>contact us</h3>
+        <form action="#">
+            <input type="text" placeholder="your name" required>
+            <input type="email" placeholder="your email" required>
+            <textarea placeholder="your message" required></textarea>
+            <button type="submit">send message</button>
+        </form>
+    </section>
+    <!--fooder-->
+    <footer>
+         <p>&copy; 2024 Grapeslab .All rights reserved</p>
+         <ul>
+            <li><a href="#">Support</a></li>
+            <li><a href="#">Customer</a></li>
+            <li><a href="#">Useful links</a></li>
+            <li><a href="#">Contact</a></li>
+         </ul>
+    </footer>
+</body>
+</html>

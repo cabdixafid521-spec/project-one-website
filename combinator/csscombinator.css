@@ -1,0 +1,17 @@
+.blog-post .author{
+    font-weight: bold;
+}
+
+.blog-post > .title{
+    color: blue;
+}
+
+.blog-post .title + .description{
+    font-size: large;
+    color: aqua;
+}
+
+.blog-post .meta ~ .content{
+    background-color: aquamarine;
+    padding-top: 10px;
+}

@@ -1,0 +1,21 @@
+ /*h1{
+    background-color: aqua;
+} 
+
+.selector{
+    color: blueviolet;
+}
+
+#idselector{
+    font-size: 50px;
+    background-color: coral;
+} */
+
+/* group selector */
+p, h1{
+    color: crimson;
+}
+
+div p{
+    background-color: darkgreen;
+}

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+     <head>
+     <meta charset="utf-8">
+     <meta http-equiv="=X-UA-compatible" content="IE=edge">
+     <title>css flex box</title>
+     <meta name="description" content="" />
+     <meta name="viewport" content="width=device-width, intial-scale-1" /> 
+     <link rel="stylesheet" href="">
+     </head>
+     <body>
+      <header>
+        <h1>our amazing products</h1>
+        <p>explore a collection of hight quality products</p>
+        <style>
+
+        *{
+          margin: 0;
+          padding: 0;
+          box-sizing: border-box;
+        }
+
+        body{
+          font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+          background-color: white;
+          color: #333;
+          line-height: 1.6;
+        }
+
+        .product-container{
+          display: flex;
+          justify-content: center;
+          gap: 20px;
+          padding: 20px;
+        }
+        header{
+          text-align: center;
+          background-color: #333;
+          color: white;
+          padding: 40px 20px;
+        }
+        .product-card{
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          background-color: white;
+          border-radius: 10px;
+          box-shadow: 0 4px 10px rgba(0,0,0,0.1); 
+        }
+.product-title{
+  font-size: 1.6rem;
+  margin: 15px;
+}
+.product-description{
+  font-size: 1rem;
+  color: #777;
+  text-align: center;
+  margin-bottom: 15px;
+}
+.product-button{
+  background-color: blue;
+  color: white;
+  border: none;
+  cursor: pointer;
+  padding: 10px 20px;
+  border-radius: 5px;
+  margin: 10px;
+}
+
+        </style>
+     </header>
+     <main>
+    <div class="product-container">
+        <div class="product-card">
+        <img src="C:\Users\Sahal Abdi\Pictures\Ice-Cream-Shop-Design-Ideas-5.webp"
+         height="200px" width="150px"  class="product-image">
+        <h1 class="product-title">product 1</h1>
+        <p class="product-description">this is a great product with amazing features</p>
+        <span class="price">$99.99</span>
+        <button class="product-button">Add to card</button>
+        </div>
+        <div class="product-card">
+        <img src="C:\Users\Sahal Abdi\Pictures\Ice-Cream-Shop-Design-Ideas-5.webp"
+         height="200px" width="150px"  class="product-image">
+        <h1 class="product-title">product 1</h1>
+        <p class="product-description">this is a great product with amazing features</p>
+        <span class="price">$99.99</span>
+        <button class="product-button">Add to card</button>
+        </div>
+    </div>
+     </main>
+     <main>
+     <div class="product-name">
+        <div class="product-id"></div>
+        <img src="C:\Users\Sahal Abdi\Pictures\ice11.webp" 
+        height="200px" width="150px" class="product-image">
+        <h1 class="product-title">product 1</h1>
+        <p class="product-container">this is a great product container</p>
+        <span class="price">$99.99</span>
+        <button class="product-button">Add to card</button>   
+        </div>     
+        <div class="product-card"></div>
+        <img src="C:\Users\Sahal Abdi\Pictures\ice11.webp" 
+        height="200px" width="150px" class="product-image">
+        <h1 class="product-title">product 1</h1>
+        <p class="product-description">this is a great product with amazing features</p>
+        <span class="price">$99.99</span>
+        <button class="product-button">Add to card</button>   
+        </div>     
+       </div>
+      </main>
+     </body>
+</html>

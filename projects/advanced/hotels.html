@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="=X-UA-compatible" content="IE=edge">
+    <title> hotels</title>
+    <meta name="description" content="" />
+    <meta name="viewport" content="width=device-width, intial-scale-1" />
+    <link rel="stylesheet" href="">
+    <style>
+        body{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            line-height: 1.6;
+            color: #333;
+        }
+        h1,h2,h3{
+            margin: 0;
+        }
+        img{
+            max-width: 100%;
+            border-radius: 8px;
+        }
+        button{
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        header{
+            background: linear-gradient(to bottom ,rgba(0,0,0,0.7),rgba(38,4,255,0.5)),
+            url("https://promos.makemytrip.com/notification/xhdpi/maldives.jpg");
+            color: white;
+            padding: 10px;
+        }
+        .navbar{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        .navbar ul{
+            display: flex;
+            list-style: none;
+            padding: 0;
+        }
+        .navbar ul li{
+            margin: 0 15px;
+        }
+        .hero-content{
+            text-align: center;
+            margin-top: 50px;
+        }
+        .hero-content button{
+            margin: 10px;
+            background-color: blue;
+            color: white;
+        }
+        .facilities-section{
+            text-align: center;
+            padding: 50px 20px;
+        }
+        .facilities-section h2{
+            font-size: 30px;
+            margin-bottom: 20px;
+        }
+        .facilities-grid{
+            display: grid;
+            grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .facilities-grid .facilities-card{
+            background-color: rgb(254, 250, 250);
+            border: 1px solid rgba(0,0,0,0.5);
+            padding: 20px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+            border-radius: 10px;
+            text-align: center;
+        }
+        .popular-hotels{
+            padding: 50px 20px;
+            width: 80%;
+            margin: 0 auto;
+        }
+        .popular-hotels .hotel-cards{
+             display: grid;
+            grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+            gap: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .popular-hotels .hotel-cards .card{
+            background-color: aliceblue;
+            border-radius: 8px;
+            overflow: hidden;
+             box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+             transition: transform 0.3s ease;
+        }
+        .popular-hotels h2{
+            text-align: center;
+            margin: 20px;
+        }
+         .popular-hotels .hotel-cards .card:hover{
+            transform: scale(1.05);
+         }
+         .card-content p{
+            text-align: center;
+         }
+         .pricing-section{
+            padding: 50px 20px;
+            width: 80%;
+            margin: 0 auto;
+            text-align: center;
+         }
+         .pricing-section .pricing-grid{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 20px;
+         }
+         .plan{
+            background-color: rgb(246, 244, 242);
+            padding: 30px;
+            border-radius: 8px;
+         }
+         .plan button{
+            background-color: rgb(8, 24, 24);
+            color: white;
+         }
+         footer{
+            padding: 10px;
+            text-align: center;
+         }
+         .menu-toggle{
+            display: none;
+         }
+         @media(max-width:768px){
+            .navbar ul{
+                display: none;
+                flex-direction: column;
+                background-color: blue;
+                width: 80%;
+                position: absolute;
+                top: 60px;
+                left: 0;
+                z-index: 1000;
+            }
+            .navbar ul .show{
+                display: flex;
+            }
+            .menu-toggle{
+                display: block;
+                background-color: none;
+                border: none;
+                font-size: 1rem;
+            }
+         }
+    </style>
+</head>
+<body>
+    <header>
+        <na class="navbar">
+            <div class="logo">Hotels</div>
+          <button class="menue-toggle">&#9776</button>
+            <ul>
+                <li>Home</li>
+                <li>Category</li>
+                <li>Blog</li>
+                <li>Contect</li>
+            </ul>
+        </na>
+        <div class="hero-content">
+            <h1>stay us feel like home</h1>
+            <p>Voluptate anim culpa nisi laborum voluptate qui ad qui veniam ex. Consectetur qui esse
+                 pariatur ipsum. Dolore proident dolor eiusmod cillum aliquip amet cillum culpa pariatur
+                  ea id. Enim fugiat irure amet occaecat est ex consequat cupidatat nulla. Est voluptate
+                   in fugiat consectetur excepteur.</p>
+                   <button>learn more</button>
+                   <button>take a tour</button>
+        </div>
+    </header>
+    <section class="facilities-section">
+        <h2>our hotel faciliaties</h2>
+        <div class="facilities-grid">
+            <div class="facilities-card">
+                <div class="facilities-icon">🚆</div>
+                <div class="facilities-icon">Wafi</div>
+                <p>Deserunt labore reprehenderit quis quis quis deserunt pariatur. Est consequat tempor 
+                    et cupidatat aliqua eu excepteur nulla exercitation adipisicing consequat in.</p>
+            </div>
+            <div class="facilities-card">
+                <div class="facilities-icon">📺</div>
+                <div class="facilities-icon">Tv</div>
+                <p>Deserunt labore reprehenderit quis quis quis deserunt pariatur. Est consequat tempor 
+                    et cupidatat aliqua eu excepteur nulla exercitation adipisicing consequat in.</p>
+            </div>
+            <div class="facilities-card">
+                <div class="facilities-icon">🍒</div>
+                <div class="facilities-icon">Food</div>
+                <p>Deserunt labore reprehenderit quis quis quis deserunt pariatur. Est consequat tempor 
+                    et cupidatat aliqua eu excepteur nulla exercitation adipisicing consequat in.</p>
+            </div>
+            <div class="facilities-card">
+                <div class="facilities-icon">🅿</div>
+                <div class="facilities-icon">Card</div>
+                <p>Deserunt labore reprehenderit quis quis quis deserunt pariatur. Est consequat tempor 
+                    et cupidatat aliqua eu excepteur nulla exercitation adipisicing consequat in.</p>
+            </div>
+        </div>
+    </section>
+    <section class="popular-hotels">
+        <h2>Popular hotels</h2>
+        <div class="hotel-cards">
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0JxgI2qCHTsxA7QPfdfjYhu9rf6CT_-1mAA&s" alt="Hotel">
+                <div class="card-content">
+                    <p>Wafi.Breakfast.Balcony</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGm8476j3UzRzc4h_hcY5smgPoRzMh2BU3bQ&s" alt="Hotel">
+                <div class="card-content">
+                    <p>Wafi.Breakfast.Balcony</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGm8476j3UzRzc4h_hcY5smgPoRzMh2BU3bQ&s" alt="Hotel">
+                <div class="card-content">
+                    <p>Wafi.Breakfast.Balcony</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGm8476j3UzRzc4h_hcY5smgPoRzMh2BU3bQ&s" alt="Hotel">
+                <div class="card-content">
+                    <p>Wafi.Breakfast.Balcony</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGm8476j3UzRzc4h_hcY5smgPoRzMh2BU3bQ&s" alt="Hotel">
+                <div class="card-content">
+                    <p>Wafi.Breakfast.Balcony</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGm8476j3UzRzc4h_hcY5smgPoRzMh2BU3bQ&s" alt="Hotel">
+                <div class="card-content">
+                    <p>Wafi.Breakfast.Balcony</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGm8476j3UzRzc4h_hcY5smgPoRzMh2BU3bQ&s" alt="Hotel">
+                <div class="card-content">
+                    <p>Wafi.Breakfast.Balcony</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGm8476j3UzRzc4h_hcY5smgPoRzMh2BU3bQ&s" alt="Hotel">
+                <div class="card-content">
+                    <p>Wafi.Breakfast.Balcony</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGm8476j3UzRzc4h_hcY5smgPoRzMh2BU3bQ&s" alt="Hotel">
+                <div class="card-content">
+                    <p>Wafi.Breakfast.Balcony</p>
+                </div>
+            </div>
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGm8476j3UzRzc4h_hcY5smgPoRzMh2BU3bQ&s" alt="Hotel">
+                <div class="card-content">
+                    <p>Wafi.Breakfast.Balcony</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="pricing-section">
+        <h2>Pricing Plan</h2>
+        <div class="pricing-grid">
+            <div class="plan">
+                <h3>Basic plan</h3>
+                <p>perfect for small stays</p>
+                <P>$20/month</P>
+                <button>Subscribe</button>
+            </div>
+            <div class="plan">
+                <h3>Intermediate</h3>
+                <p>Idial for weakend travels</p>
+                <P>$30/month</P>
+                <button>Subscribe</button>
+            </div>
+            <div class="plan">
+                <h3>Pro</h3>
+                <p>Idial for weakend travels</p>
+                <P>$50/month</P>
+                <button>Subscribe</button>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2024 Hotels .All rights reserved</p>
+    </footer>
+    <script>
+        const menutoggle=document.querySelector('.menu-toggle');
+        const navbar=document.querySelector('.navbar ul');
+        menutoggle.addEventListener('click',() =>{
+            navbar .classList.toggle('show')
+        })
+    </script>
+</body>
+</html>

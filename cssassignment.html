@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+     <head>
+     <meta charset="utf-8">
+     <meta http-equiv="=X-UA-compatible" content="IE=edge">
+     <title>css speudo</title>
+     <meta name="description" content="" />
+     <meta name="viewport" content="width=device-width, intial-scale-1" /> 
+     <link rel="stylesheet" href="">
+     <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            font-family: 'Courier New', Courier, monospace;
+            background-color: aliceblue;
+            padding: 20px;
+        }
+        h1{
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            color: blue;
+        }
+        h2{
+            font-size: 1.2rem;
+            color: aqua;
+        }
+        .Home{
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+            max-width: 100%;
+            background-color: #666;
+            margin: 0 auto;
+        }
+        /*mobile devices*/
+
+        @media (max-width: 480px){
+            h1{
+                font-size: 1.1rem;
+            }
+            h2{
+                font-size: 0.9rem;
+            }
+        }
+            .Home{
+                grid-template-columns: 1fr;
+            }
+             /*tablet devices*/
+
+        @media (min-width: 768px){
+            h1{
+                font-size: 1.3rem;
+            }
+            h2{
+                font-size: 1rem;
+            }
+        }
+        /*desktop devices*/
+
+        @media (min-width: 1024px){
+            h1{
+                font-size: 1.3rem;
+            }
+            h2{
+                font-size: 1rem;
+            }
+            .Home{
+                grid-template-columns: 1fr 1fr 1fr 1fr;
+            }
+
+        }
+           
+            
+
+     </style>
+
+
+ </head>
+<body>
+   <header>
+    <h1 class="title">my portfolio</h1>
+    <nav>
+     <ul class="Home">
+        <li><a href="#about">about</a></li>
+        <li><a href="#contact">contact</a></li>
+     </ul>
+    </nav>
+   </header>
+   <section id="about">
+   <h2>about me</h2>
+   <ul class="skills">
+       <li>html</li>
+       <li>css</li>
+       <li>js</li>
+       <li>react</li>
+       <li>node js</li>
+   </ul>
+   </section>
+   <section id="contact">
+    <h2>contect me</h2>
+    <form>
+        <label form="name">name:</label>
+        <input type="text" id="name" class="input" placeholder="your name" required />
+        <label form="Email">Email:</label>
+        <input type="Email" id="Email" class="input" placeholder="your email" required />
+        <button type="submit"> submit</button>
+    </form>
+   </section>
+   <footer>
+    <p> &copy; 2024 my portfolio</p>
+   </footer>
+</body>
+</html>
